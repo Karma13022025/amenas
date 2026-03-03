@@ -1,0 +1,160 @@
+/* =========================================
+   COTIZADOR — Diseño Premium
+   ========================================= */
+
+/* Estilos legacy mantenidos por compatibilidad */
+.seccionCotizarMinimalista {
+    text-align: center;
+    padding: 0px 20px;
+    margin: 0px auto 70px;
+    max-width: 800px;
+    background-color: transparent;
+}
+
+.lineaDivisora {
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(216, 27, 96, 0.15), transparent);
+    width: 50%;
+    margin: 0 auto 50px auto;
+}
+
+.lineaDivisoraInferior {
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(216, 27, 96, 0.15), transparent);
+    width: 50%;
+    margin: 60px auto 0 auto;
+}
+
+.tituloMinimalistaCotizar {
+    font-size: 2.2rem;
+    color: #222;
+    font-weight: 300;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.textoMinimalistaCotizar {
+    font-size: 1.15rem;
+    color: #777;
+    margin-bottom: 35px;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+/* =========================================
+   FORMULARIO — Premium
+   ========================================= */
+.contenedorCotizador {
+    max-width: 620px;
+    margin: 40px auto 60px auto;
+    padding: 40px 35px;
+    background: var(--fondo-tarjeta, white);
+    border-radius: var(--radio-lg, 30px);
+    box-shadow: var(--sombra-media, 0 8px 30px rgba(0, 0, 0, 0.06));
+    border: 1px solid var(--borde-suave, rgba(216, 27, 96, 0.08));
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decoración superior */
+.contenedorCotizador::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--rosa-gradiente, linear-gradient(135deg, #e91e63, #d81b60, #ad1457));
+}
+
+.formularioPastel {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.grupoInput {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.grupoInput label {
+    font-weight: 700;
+    color: var(--texto-primario, #2d2d2d);
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    letter-spacing: 0.2px;
+}
+
+.grupoInput input,
+.grupoInput select,
+.grupoInput textarea {
+    padding: 14px 18px;
+    border: 2px solid rgba(216, 27, 96, 0.08);
+    border-radius: var(--radio-sm, 12px);
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: var(--fondo-principal, #faf9f7);
+    transition: all var(--transicion, 0.35s);
+    color: var(--texto-primario, #333);
+}
+
+.grupoInput input:focus,
+.grupoInput select:focus,
+.grupoInput textarea:focus {
+    outline: none;
+    border-color: var(--rosa-primario, #d81b60);
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(216, 27, 96, 0.08);
+}
+
+.grupoInput input::placeholder,
+.grupoInput textarea::placeholder {
+    color: var(--texto-terciario, #bbb);
+}
+
+.grupoInput select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23d81b60' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 40px;
+}
+
+.grupoInput textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* =========================================
+   ADVERTENCIA BETÚN
+   ========================================= */
+.advertenciaBetun {
+    background: linear-gradient(135deg, rgba(255, 244, 247, 0.8), rgba(252, 228, 236, 0.5));
+    border-left: 4px solid var(--rosa-primario, #d81b60);
+    color: var(--texto-secundario, #555);
+    padding: 14px 16px;
+    margin-top: 12px;
+    font-size: 0.85rem;
+    border-radius: 0 var(--radio-sm, 12px) var(--radio-sm, 12px) 0;
+    line-height: 1.5;
+}
+
+.advertenciaBetun strong {
+    color: var(--rosa-primario, #d81b60);
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media (max-width: 600px) {
+    .contenedorCotizador {
+        margin: 20px 15px 40px;
+        padding: 30px 20px;
+        border-radius: var(--radio-md, 20px);
+    }
+}
